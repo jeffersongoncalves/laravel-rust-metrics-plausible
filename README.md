@@ -2,6 +2,10 @@
 
 # Laravel Rust Metrics Plausible
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-metrics-plausible?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-metrics-plausible/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-metrics-plausible/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-metrics-plausible?style=flat-square)](LICENSE.md)
+
 [Plausible Analytics](https://plausible.io) Stats API v2 client for [Laravel for Rust](https://laravel.com/rust). Fetch visitors, pageviews, sources, countries, devices, goal conversions and realtime visitors, and manage sites and goals. Works with Plausible Cloud and self-hosted Plausible Community Edition.
 
 The credentials are stored in the database with [laravel-rust-settings](https://github.com/jeffersongoncalves/laravel-rust-settings), in the same rows as the PHP package (group `metrics-plausible`).
